@@ -134,4 +134,31 @@ public class test12 {
 
 }
 
+
+package test;
+
+public class test13 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int i;
+		int j;
+		for(i=1;i<5;i++) {
+			for(j=0;j<i;j++) {
+				if(i != 2) {
+					System.out.print('*');
+				}else {
+					System.out.println("**");
+				}
+			}
+		  if(i != 2) {
+			  System.out.println("");
+		  }else {
+			  System.out.print("");
+		  }
+		}
+	}
+
+}
+
 ~~~
